@@ -1,0 +1,18 @@
+name: xci-escape-bpnet
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - samtools
+  - pip:
+    - click
+    - matplotlib==3.11.2
+    - numpy==2.4.6
+    - openpyxl
+    - pandas==3.1.1
+    - scipy==1.17.1
+    - statsmodels==0.15.0
+    - tensorflow==2.21.0
+    - tf-keras==2.21.0
